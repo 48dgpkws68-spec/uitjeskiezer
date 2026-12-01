@@ -151,3 +151,22 @@ document.querySelectorAll("[data-afilter]").forEach(function(b){
     document.querySelectorAll(".acs .ac").forEach(function(el){ el.style.display = (k === "all" || (" " + el.getAttribute("data-kind") + " ").indexOf(" " + k + " ") > -1) ? "" : "none"; });
   });
 });
+
+/* Stay22-kaart (1 dec 2026): pas na een klik op "Toon op de kaart" invoegen, zodat Stay22 vooraf niets laadt en geen cookies plaatst.
+   Zonder JS blijft de knop verborgen en staat alleen de link naar de overnachtingen er. */
+document.querySelectorAll("[data-stay-map]").forEach(function(b){
+  var box = b.closest(".stay") && b.closest(".stay").querySelector(".stay-map");
+  if (!box) return;
+  b.hidden = false;
+  b.addEventListener("click", function(){
+    if (!box.firstChild){
+      var f = document.createElement("iframe");
+      f.setAttribute("loading", "lazy"); f.setAttribute("style", "width:100%;height:380px;border:none");
+      f.title = b.getAttribute("data-stay-title") || "Kaart met overnachtingen"; f.src = b.getAttribute("data-stay-map");
+      box.appendChild(f);
+    }
+    var open = box.hidden;
+    box.hidden = !open; b.setAttribute("aria-expanded", open ? "true" : "false");
+    b.textContent = open ? "Verberg de kaart" : "Toon op de kaart";
+  });
+});

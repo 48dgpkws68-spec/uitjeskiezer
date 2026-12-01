@@ -212,3 +212,15 @@ footer ul{list-style:none;padding:0;margin:0}footer li{padding:3px 0}footer a{co
 /* uitje-pagina's (groeimotor N15) */
 .up-link{color:var(--coral-d);font-weight:600;white-space:nowrap}
 .up .item{margin:18px 0 22px}.up .txt{margin:0 0 18px;max-width:760px}.up .pc{margin:0 0 18px}.up .guide ul{padding-left:20px;line-height:1.8}
+/* ---------- Stay22: overnachten in de buurt (1 dec 2026) ---------- */
+.stay{margin:36px 0;background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px 26px;box-shadow:var(--sh)}
+.stay [hidden]{display:none!important}
+.stay-h{display:flex;gap:14px;align-items:flex-start}
+.stay-ico{flex:0 0 auto;width:46px;height:46px;border-radius:14px;background:var(--soft);display:grid;place-items:center;font-size:1.35rem;line-height:1}
+.stay h2{font-size:clamp(1.25rem,2.6vw,1.6rem);margin:4px 0 6px}
+.stay-h p{margin:0;color:var(--ink-2);max-width:680px}
+.stay-acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.stay-map{margin-top:16px;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--soft)}
+.stay-map iframe{display:block}
+.stay-note{font-size:.82rem;color:var(--ink-2);margin:14px 0 0}
+@media (max-width:560px){.stay{padding:20px 18px}.stay-ico{width:40px;height:40px;font-size:1.2rem}.stay-acts .btn{width:100%;justify-content:center}}

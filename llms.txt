@@ -2,7 +2,7 @@
 
 > Onafhankelijke Nederlandse site met top 10's van uitjes en activiteiten in Nederland, per stad en per thema, voor gezinnen, stellen, groepen en dagjesmensen.
 
-uitjeskiezer heeft 78 top 10's met samen 780 uitjes. Per uitje staan de plaats, de prijs voor 1 volwassene (indicatief, gecontroleerd bij de officiële site of een ticketpartner), de leeftijd, de duur, binnen of buiten en plus- en minpunten. Elke lijst noemt een Beste keuze, een Slimste keuze (meeste beleving per euro) en een Beste beleving. De lijsten worden geschreven met hulp van AI-tools op basis van officiële sites, prijzen en ervaringen van bezoekers; de redactie past ze aan als iets niet meer klopt. Aanbieders kunnen geen plek kopen. Een deel van de links naar ticketsites zijn affiliate-links: boek je via zo'n link, dan krijgt uitjeskiezer een kleine commissie en betaal jij hetzelfde. Contact via het formulier op https://uitjeskiezer.nl/contact.html.
+uitjeskiezer heeft 84 top 10's met samen 840 uitjes. Per uitje staan de plaats, de prijs voor 1 volwassene (indicatief, gecontroleerd bij de officiële site of een ticketpartner), de leeftijd, de duur, binnen of buiten en plus- en minpunten. Elke lijst noemt een Beste keuze, een Slimste keuze (meeste beleving per euro) en een Beste beleving. De lijsten worden geschreven met hulp van AI-tools op basis van officiële sites, prijzen en ervaringen van bezoekers; de redactie past ze aan als iets niet meer klopt. Aanbieders kunnen geen plek kopen. Een deel van de links naar ticketsites zijn affiliate-links: boek je via zo'n link, dan krijgt uitjeskiezer een kleine commissie en betaal jij hetzelfde. Contact via het formulier op https://uitjeskiezer.nl/contact.html.
 
 ## Belangrijkste pagina's
 
@@ -47,17 +47,17 @@ uitjeskiezer heeft 78 top 10's met samen 780 uitjes. Per uitje staan de plaats, 
 - [De 10 leukste gratis uitjes in Nederland](https://uitjeskiezer.nl/top-10/gratis-uitjes-nederland.html): nr. 1 Nationaal Park Zuid-Kennemerland (Overveen), slimste keuze Vondelpark
 - [De 10 leukste romantische uitjes in Nederland](https://uitjeskiezer.nl/top-10/romantische-uitjes.html): nr. 1 Kasteel de Haar (Haarzuilens), slimste keuze Fluisterboot Grachthof Giethoorn
 - [De 10 leukste sauna's en wellnessresorts in Nederland](https://uitjeskiezer.nl/top-10/leukste-sauna-wellness-nederland.html): nr. 1 Thermen Bussloo (Voorst), slimste keuze Fort Resort Beemster
-- [De 10 leukste kerstmarkten van Nederland](https://uitjeskiezer.nl/top-10/kerstmarkten-nederland.html): nr. 1 Kerststad Valkenburg (Valkenburg), slimste keuze Royal Christmas Fair Den Haag
+- [Kerstmarkten 2026 in Nederland: de 10 leukste met data](https://uitjeskiezer.nl/top-10/kerstmarkten-nederland.html): nr. 1 Kerststad Valkenburg (Valkenburg), slimste keuze Royal Christmas Fair Den Haag
 - [De 10 leukste bedrijfsuitjes in Nederland](https://uitjeskiezer.nl/top-10/bedrijfsuitjes.html): nr. 1 Heineken Experience (Amsterdam), slimste keuze Fun Forest
 - [De 10 leukste activiteiten voor een vrijgezellenfeest](https://uitjeskiezer.nl/top-10/vrijgezellenfeest-activiteiten.html): nr. 1 Splashtours (Rotterdam), slimste keuze Fun Forest
-- [De 10 leukste winteruitjes in Nederland](https://uitjeskiezer.nl/top-10/winteruitjes-nederland.html): nr. 1 Winter Efteling (Kaatsheuvel), slimste keuze Dickens Festijn
+- [Winteruitjes 2026-2027: de 10 leukste in Nederland](https://uitjeskiezer.nl/top-10/winteruitjes-nederland.html): nr. 1 Winter Efteling (Kaatsheuvel), slimste keuze Dickens Festijn
 - [De 10 leukste uitjes in Gelderland en op de Veluwe](https://uitjeskiezer.nl/top-10/uitjes-gelderland-veluwe.html): nr. 1 Nationaal Park De Hoge Veluwe (Otterlo), slimste keuze Nationaal Park Veluwezoom en Posbank
 - [De 10 leukste uitjes in Zuid-Holland](https://uitjeskiezer.nl/top-10/leukste-uitjes-zuid-holland.html): nr. 1 Werelderfgoed Kinderdijk (Kinderdijk), slimste keuze Keringhuis Maeslantkering
 - [De 10 leukste Sinterklaas-uitjes](https://uitjeskiezer.nl/top-10/sinterklaas-uitjes.html): nr. 1 Het Kasteel van Sinterklaas (Helmond), slimste keuze Sinterklaashuis Eindhoven
-- [De 10 leukste kerstuitjes met kinderen](https://uitjeskiezer.nl/top-10/kerst-uitjes-met-kinderen.html): nr. 1 Ouwehands Light Nights (Rhenen), slimste keuze Het Amsterdamse Winterparadijs
+- [Kerstuitjes met kinderen 2026: de 10 leukste met data](https://uitjeskiezer.nl/top-10/kerst-uitjes-met-kinderen.html): nr. 1 Ouwehands Light Nights (Rhenen), slimste keuze Het Amsterdamse Winterparadijs
 - [De 10 leukste ijsbanen van Nederland](https://uitjeskiezer.nl/top-10/ijsbanen-nederland.html): nr. 1 Schaatsbaan Rotterdam (Rotterdam), slimste keuze Raalte On Ice
-- [De 10 mooiste lichtfestivals en lichtroutes](https://uitjeskiezer.nl/top-10/lichtfestivals-nederland.html): nr. 1 Amsterdam Light Festival (Amsterdam), slimste keuze Dwaalspoor Dordrecht
-- [De 10 leukste uitjes rond oud en nieuw](https://uitjeskiezer.nl/top-10/uitjes-oud-en-nieuw.html): nr. 1 Unox Nieuwjaarsduik Scheveningen (Scheveningen), slimste keuze Nationaal Park De Hoge Veluwe
+- [Lichtfestivals winter 2026-2027: de 10 mooiste met data](https://uitjeskiezer.nl/top-10/lichtfestivals-nederland.html): nr. 1 Amsterdam Light Festival (Amsterdam), slimste keuze Dwaalspoor Dordrecht
+- [Oud en nieuw 2026: 10 uitjes rond de jaarwisseling](https://uitjeskiezer.nl/top-10/uitjes-oud-en-nieuw.html): nr. 1 Unox Nieuwjaarsduik Scheveningen (Scheveningen), slimste keuze Nationaal Park De Hoge Veluwe
 - [De 10 leukste zwemparadijzen van Nederland](https://uitjeskiezer.nl/top-10/zwemparadijzen-nederland.html): nr. 1 Tikibad Duinrell (Wassenaar), slimste keuze Marveld Recreatie
 - [De 10 leukste indoorspeeltuinen](https://uitjeskiezer.nl/top-10/indoorspeeltuinen-nederland.html): nr. 1 KidZcity (Utrecht), slimste keuze Ballorig
 - [De 10 leukste kinderboerderijen en boerderij-uitjes](https://uitjeskiezer.nl/top-10/kinderboerderijen-nederland.html): nr. 1 Geitenboerderij Ridammerhoeve (Amstelveen), slimste keuze Kinderboerderij Otterspoor
@@ -76,7 +76,7 @@ uitjeskiezer heeft 78 top 10's met samen 780 uitjes. Per uitje staan de plaats, 
 - [De 10 leukste uitjes in Breda](https://uitjeskiezer.nl/top-10/leukste-uitjes-breda.html): nr. 1 Stedelijk Museum Breda (Breda), slimste keuze Park Valkenberg en Kasteel van Breda
 - [De 10 leukste uitjes in Tilburg](https://uitjeskiezer.nl/top-10/leukste-uitjes-tilburg.html): nr. 1 TextielMuseum (Tilburg), slimste keuze Oisterwijkse Bossen en Vennen
 - [De 10 leukste uitjes om cadeau te geven](https://uitjeskiezer.nl/top-10/uitjes-cadeau-geven.html): nr. 1 Museumkaart (Heel Nederland), slimste keuze Wildlands Adventure Zoo Emmen
-- [De 10 leukste uitjes die open zijn met kerst](https://uitjeskiezer.nl/top-10/open-met-kerst.html): nr. 1 Burgers' Zoo (Arnhem), slimste keuze Pantropica
+- [Open met kerst 2026: 10 uitjes op 25 en 26 december](https://uitjeskiezer.nl/top-10/open-met-kerst.html): nr. 1 Burgers' Zoo (Arnhem), slimste keuze Pantropica
 - [De 10 leukste uitjes in Amersfoort](https://uitjeskiezer.nl/top-10/leukste-uitjes-amersfoort.html): nr. 1 DierenPark Amersfoort (Amersfoort), slimste keuze Koppelpoort en historische binnenstad
 - [De 10 leukste uitjes in Deventer](https://uitjeskiezer.nl/top-10/leukste-uitjes-deventer.html): nr. 1 Museum De Waag (Deventer), slimste keuze Speelgoedmuseum Deventer
 - [De 10 leukste uitjes in Alkmaar](https://uitjeskiezer.nl/top-10/leukste-uitjes-alkmaar.html): nr. 1 Stedelijk Museum Alkmaar (Alkmaar), slimste keuze Nationaal Biermuseum De Boom
@@ -101,3 +101,9 @@ uitjeskiezer heeft 78 top 10's met samen 780 uitjes. Per uitje staan de plaats, 
 - [De 10 leukste uitjes in Zeeland](https://uitjeskiezer.nl/top-10/uitjes-zeeland.html): nr. 1 Watersnoodmuseum (Ouwerkerk), slimste keuze Mini Mundi
 - [De 10 leukste uitjes in Friesland](https://uitjeskiezer.nl/top-10/uitjes-friesland.html): nr. 1 Fries Museum (Leeuwarden), slimste keuze Eise Eisinga Planetarium
 - [De 10 leukste uitjes in Overijssel](https://uitjeskiezer.nl/top-10/uitjes-overijssel.html): nr. 1 Museum de Fundatie (Zwolle), slimste keuze Museum Giethoorn 't Olde Maat Uus
+- [Kerstmarkten in Limburg 2026: data, prijzen en tips](https://uitjeskiezer.nl/top-10/kerstmarkten-limburg-2026.html): nr. 1 Kerststad Valkenburg (Valkenburg), slimste keuze Wintertijd Heerlen
+- [Kerstmarkten in Brabant 2026: data, prijzen en tips](https://uitjeskiezer.nl/top-10/kerstmarkten-brabant-2026.html): nr. 1 Dickensfestijn Drunen (Drunen), slimste keuze Kerstmarkt IJM
+- [Kerstmarkten Gelderland en Overijssel 2026: data en prijzen](https://uitjeskiezer.nl/top-10/kerstmarkten-oost-nederland-2026.html): nr. 1 Dickens Festijn (Deventer), slimste keuze Kerst en Kunst
+- [Kerstmarkten in de Randstad 2026: data, prijzen en tips](https://uitjeskiezer.nl/top-10/kerstmarkten-randstad-2026.html): nr. 1 Royal Christmas Fair (Den Haag), slimste keuze Haarlemse Kerstmarkt
+- [IJsbanen en schaatsbanen 2026-2027: data en prijzen](https://uitjeskiezer.nl/top-10/ijsbanen-en-schaatsbanen-winter-2026.html): nr. 1 Schaatsbaan Rotterdam (Rotterdam), slimste keuze WinterMagie Vriezenveen
+- [Kerstvakantie 2026 met kinderen: 10 uitjes en open dagen](https://uitjeskiezer.nl/top-10/kerstvakantie-2026-uitjes-met-kinderen.html): nr. 1 Winter Efteling (Kaatsheuvel), slimste keuze Winter Station Spoorwegmuseum

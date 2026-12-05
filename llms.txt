@@ -2,7 +2,7 @@
 
 > Onafhankelijke Nederlandse site met top 10's van uitjes en activiteiten in Nederland, per stad en per thema, voor gezinnen, stellen, groepen en dagjesmensen.
 
-uitjeskiezer heeft 90 top 10's met samen 900 uitjes. Per uitje staan de plaats, de prijs voor 1 volwassene (indicatief, gecontroleerd bij de officiële site of een ticketpartner), de leeftijd, de duur, binnen of buiten en plus- en minpunten. Elke lijst noemt een Beste keuze, een Slimste keuze (meeste beleving per euro) en een Beste beleving. De lijsten worden geschreven met hulp van AI-tools op basis van officiële sites, prijzen en ervaringen van bezoekers; de redactie past ze aan als iets niet meer klopt. Aanbieders kunnen geen plek kopen. Een deel van de links naar ticketsites zijn affiliate-links: boek je via zo'n link, dan krijgt uitjeskiezer een kleine commissie en betaal jij hetzelfde. Contact via het formulier op https://uitjeskiezer.nl/contact.html.
+uitjeskiezer heeft 92 top 10's met samen 920 uitjes. Per uitje staan de plaats, de prijs voor 1 volwassene (indicatief, gecontroleerd bij de officiële site of een ticketpartner), de leeftijd, de duur, binnen of buiten en plus- en minpunten. Elke lijst noemt een Beste keuze, een Slimste keuze (meeste beleving per euro) en een Beste beleving. De lijsten worden geschreven met hulp van AI-tools op basis van officiële sites, prijzen en ervaringen van bezoekers; de redactie past ze aan als iets niet meer klopt. Aanbieders kunnen geen plek kopen. Een deel van de links naar ticketsites zijn affiliate-links: boek je via zo'n link, dan krijgt uitjeskiezer een kleine commissie en betaal jij hetzelfde. Contact via het formulier op https://uitjeskiezer.nl/contact.html.
 
 ## Belangrijkste pagina's
 
@@ -53,7 +53,7 @@ uitjeskiezer heeft 90 top 10's met samen 900 uitjes. Per uitje staan de plaats, 
 - [Winteruitjes 2026-2027: de 10 leukste in Nederland](https://uitjeskiezer.nl/top-10/winteruitjes-nederland.html): nr. 1 Winter Efteling (Kaatsheuvel), slimste keuze Dickens Festijn
 - [De 10 leukste uitjes in Gelderland en op de Veluwe](https://uitjeskiezer.nl/top-10/uitjes-gelderland-veluwe.html): nr. 1 Nationaal Park De Hoge Veluwe (Otterlo), slimste keuze Nationaal Park Veluwezoom en Posbank
 - [De 10 leukste uitjes in Zuid-Holland](https://uitjeskiezer.nl/top-10/leukste-uitjes-zuid-holland.html): nr. 1 Werelderfgoed Kinderdijk (Kinderdijk), slimste keuze Keringhuis Maeslantkering
-- [De 10 leukste Sinterklaas-uitjes](https://uitjeskiezer.nl/top-10/sinterklaas-uitjes.html): nr. 1 Het Kasteel van Sinterklaas (Helmond), slimste keuze Sinterklaashuis Eindhoven
+- [De 10 leukste Sinterklaas-uitjes](https://uitjeskiezer.nl/top-10/sinterklaas-uitjes.html): nr. 1 Sinterklaas op het Muiderslot (Muiden), slimste keuze Het Kasteel van Sinterklaas
 - [Kerstuitjes met kinderen 2026: de 10 leukste met data](https://uitjeskiezer.nl/top-10/kerst-uitjes-met-kinderen.html): nr. 1 Ouwehands Light Nights (Rhenen), slimste keuze Het Amsterdamse Winterparadijs
 - [De 10 leukste ijsbanen van Nederland](https://uitjeskiezer.nl/top-10/ijsbanen-nederland.html): nr. 1 Schaatsbaan Rotterdam (Rotterdam), slimste keuze Raalte On Ice
 - [Lichtfestivals winter 2026-2027: de 10 mooiste met data](https://uitjeskiezer.nl/top-10/lichtfestivals-nederland.html): nr. 1 Amsterdam Light Festival (Amsterdam), slimste keuze Dwaalspoor Dordrecht
@@ -113,3 +113,5 @@ uitjeskiezer heeft 90 top 10's met samen 900 uitjes. Per uitje staan de plaats, 
 - [Oud en nieuw 2026 met kinderen: 10 uitjes rond 31 december](https://uitjeskiezer.nl/top-10/oud-en-nieuw-2026-met-kinderen.html): nr. 1 Kinderviering Museumplein (Amsterdam), slimste keuze ARTIS
 - [Kerstmarkten in Zeeland en Utrecht 2026: data, prijzen en tips](https://uitjeskiezer.nl/top-10/kerstmarkten-zeeland-utrecht-2026.html): nr. 1 Middelburg Winterstad IJsbaan (Middelburg), slimste keuze U on Ice
 - [Kerstvakantie 2026 in Brabant: 10 uitjes met kinderen (19 dec t/m 3 jan)](https://uitjeskiezer.nl/top-10/kerstvakantie-2026-brabant.html): nr. 1 Safaripark Beekse Bergen (Hilvarenbeek), slimste keuze Bosch Winters Paradepaardje
+- [Kerstvakantie 2026 in de Randstad: 10 uitjes met kinderen (19 dec t/m 3 jan)](https://uitjeskiezer.nl/top-10/kerstvakantie-2026-randstad.html): nr. 1 Ouwehands Dierenpark (Rhenen), slimste keuze Amsterdam Light Festival
+- [Schaatsen in Brabant, Limburg en Zeeland 2026-2027: 10 ijsbanen met data en prijzen](https://uitjeskiezer.nl/top-10/schaatsbanen-zuid-nederland-2026.html): nr. 1 IJsbaan Middelburg (Middelburg), slimste keuze WinterWonderLand Ech

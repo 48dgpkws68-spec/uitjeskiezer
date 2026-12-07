@@ -2,7 +2,7 @@
 
 > Onafhankelijke Nederlandse site met top 10's van uitjes en activiteiten in Nederland, per stad en per thema, voor gezinnen, stellen, groepen en dagjesmensen.
 
-uitjeskiezer heeft 94 top 10's met samen 940 uitjes. Per uitje staan de plaats, de prijs voor 1 volwassene (indicatief, gecontroleerd bij de officiële site of een ticketpartner), de leeftijd, de duur, binnen of buiten en plus- en minpunten. Elke lijst noemt een Beste keuze, een Slimste keuze (meeste beleving per euro) en een Beste beleving. De lijsten worden geschreven met hulp van AI-tools op basis van officiële sites, prijzen en ervaringen van bezoekers; de redactie past ze aan als iets niet meer klopt. Aanbieders kunnen geen plek kopen. Een deel van de links naar ticketsites zijn affiliate-links: boek je via zo'n link, dan krijgt uitjeskiezer een kleine commissie en betaal jij hetzelfde. Contact via het formulier op https://uitjeskiezer.nl/contact.html.
+uitjeskiezer heeft 96 top 10's met samen 960 uitjes. Per uitje staan de plaats, de prijs voor 1 volwassene (indicatief, gecontroleerd bij de officiële site of een ticketpartner), de leeftijd, de duur, binnen of buiten en plus- en minpunten. Elke lijst noemt een Beste keuze, een Slimste keuze (meeste beleving per euro) en een Beste beleving. De lijsten worden geschreven met hulp van AI-tools op basis van officiële sites, prijzen en ervaringen van bezoekers; de redactie past ze aan als iets niet meer klopt. Aanbieders kunnen geen plek kopen. Een deel van de links naar ticketsites zijn affiliate-links: boek je via zo'n link, dan krijgt uitjeskiezer een kleine commissie en betaal jij hetzelfde. Contact via het formulier op https://uitjeskiezer.nl/contact.html.
 
 ## Belangrijkste pagina's
 
@@ -53,7 +53,7 @@ uitjeskiezer heeft 94 top 10's met samen 940 uitjes. Per uitje staan de plaats, 
 - [Winteruitjes 2026-2027: de 10 leukste in Nederland](https://uitjeskiezer.nl/top-10/winteruitjes-nederland.html): nr. 1 Winter Efteling (Kaatsheuvel), slimste keuze Dickens Festijn
 - [De 10 leukste uitjes in Gelderland en op de Veluwe](https://uitjeskiezer.nl/top-10/uitjes-gelderland-veluwe.html): nr. 1 Nationaal Park De Hoge Veluwe (Otterlo), slimste keuze Nationaal Park Veluwezoom en Posbank
 - [De 10 leukste uitjes in Zuid-Holland](https://uitjeskiezer.nl/top-10/leukste-uitjes-zuid-holland.html): nr. 1 Werelderfgoed Kinderdijk (Kinderdijk), slimste keuze Keringhuis Maeslantkering
-- [De 10 leukste Sinterklaas-uitjes](https://uitjeskiezer.nl/top-10/sinterklaas-uitjes.html): nr. 1 Sinterklaas op het Muiderslot (Muiden), slimste keuze Het Kasteel van Sinterklaas
+- [De 10 leukste Sinterklaas-uitjes](https://uitjeskiezer.nl/top-10/sinterklaas-uitjes.html): nr. 1 Het Kasteel van Sinterklaas (Helmond), slimste keuze Sinterklaashuis Eindhoven
 - [Kerstuitjes met kinderen 2026: de 10 leukste met data](https://uitjeskiezer.nl/top-10/kerst-uitjes-met-kinderen.html): nr. 1 Ouwehands Light Nights (Rhenen), slimste keuze Het Amsterdamse Winterparadijs
 - [De 10 leukste ijsbanen van Nederland](https://uitjeskiezer.nl/top-10/ijsbanen-nederland.html): nr. 1 Schaatsbaan Rotterdam (Rotterdam), slimste keuze Raalte On Ice
 - [Lichtfestivals winter 2026-2027: de 10 mooiste met data](https://uitjeskiezer.nl/top-10/lichtfestivals-nederland.html): nr. 1 Amsterdam Light Festival (Amsterdam), slimste keuze Dwaalspoor Dordrecht
@@ -117,3 +117,5 @@ uitjeskiezer heeft 94 top 10's met samen 940 uitjes. Per uitje staan de plaats, 
 - [Schaatsen in Brabant, Limburg en Zeeland 2026-2027: 10 ijsbanen met data en prijzen](https://uitjeskiezer.nl/top-10/schaatsbanen-zuid-nederland-2026.html): nr. 1 IJsbaan Middelburg (Middelburg), slimste keuze WinterWonderLand Ech
 - [Kerstvakantie 2026 in Gelderland en Overijssel: 10 uitjes met kinderen (19 dec t/m 3 jan)](https://uitjeskiezer.nl/top-10/kerstvakantie-2026-oost-nederland.html): nr. 1 Burgers' Zoo (Arnhem), slimste keuze Schaatsen in Oud Kampen
 - [Schaatsen in Noord- en Oost-Nederland 2026-2027: 10 ijsbanen met data en prijzen](https://uitjeskiezer.nl/top-10/schaatsbanen-noord-oost-nederland-2026.html): nr. 1 Schaatsbaan Hengelo (Hengelo), slimste keuze De VDK Winterarena
+- [Kerstvakantie 2026 in Groningen, Friesland en Drenthe: 10 uitjes met kinderen (19 dec t/m 3 jan)](https://uitjeskiezer.nl/top-10/kerstvakantie-2026-noord-nederland.html): nr. 1 Wildlands Adventure Zoo Emmen (Emmen), slimste keuze Natuurmuseum Fryslân
+- [Kerstvakantie 2026 in Limburg en Zeeland: 10 uitjes met kinderen (19 dec t/m 3 jan)](https://uitjeskiezer.nl/top-10/kerstvakantie-2026-limburg-zeeland.html): nr. 1 GaiaZOO (Kerkrade), slimste keuze Magisch Maastricht

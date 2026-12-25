@@ -170,3 +170,23 @@ document.querySelectorAll("[data-stay-map]").forEach(function(b){
     b.textContent = open ? "Verberg de kaart" : "Toon op de kaart";
   });
 });
+
+/* Afgelopen uitjes (25 dec 2026): de site wordt niet elke dag opnieuw gebouwd. Een uitje met data-tot (laatste dag) krijgt vanaf de dag
+   erna hier "Voorbij voor dit seizoen" en verliest zijn ticketknop, op de topkaart, in de tabel en in de lijst. */
+(function(){
+  var n = new Date(), d = n.getFullYear() + "-" + ("0" + (n.getMonth() + 1)).slice(-2) + "-" + ("0" + n.getDate()).slice(-2);
+  document.querySelectorAll("[data-tot]").forEach(function(el){
+    if (el.getAttribute("data-tot") >= d) return;
+    el.classList.add("is-voorbij");
+    el.querySelectorAll(".btn-go").forEach(function(b){ b.remove(); });
+    if (el.tagName === "TR"){
+      var pr = el.querySelector("td.nw"); if (pr) pr.textContent = "Voorbij";
+      var tk = el.querySelector("td.tk"), l = el.querySelector("a[href^='#nr-']");
+      if (tk && l && !tk.firstElementChild){ var a = document.createElement("a"); a.className = "tk-m"; a.href = l.getAttribute("href"); a.textContent = "Bekijk"; tk.appendChild(a); }
+      return;
+    }
+    var top = el.querySelector(".item-top, .pod-b"), lb = el.querySelector(".lb");
+    if (!lb && top){ lb = document.createElement("span"); top.insertBefore(lb, top.firstChild); }
+    if (lb){ lb.className = "lb lb-voorbij"; lb.textContent = "Voorbij voor dit seizoen"; }
+  });
+})();
